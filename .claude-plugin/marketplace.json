@@ -1,0 +1,18 @@
+{
+  "name": "martllm",
+  "description": "MartLLM for Claude Code: make pictures, videos, voice-overs and music from your session with one MartLLM account, and look up model prices.",
+  "owner": {
+    "name": "MartLLM",
+    "email": "contact@martllm.com",
+    "url": "https://martllm.com"
+  },
+  "plugins": [
+    {
+      "name": "martllm",
+      "source": "./plugins/martllm",
+      "description": "MartLLM's MCP tools (sign in in the browser, no key to copy), a keyless price catalog, and the MartLLM skill.",
+      "category": "productivity",
+      "tags": ["ai-video", "ai-image", "music", "text-to-speech", "model-prices", "mcp"]
+    }
+  ]
+}

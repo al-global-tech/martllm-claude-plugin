@@ -1,0 +1,20 @@
+{
+  "name": "martllm",
+  "displayName": "MartLLM",
+  "version": "1.0.0",
+  "description": "Make and edit pictures, start videos and music, and price any request with your MartLLM account from Claude Code. Includes a keyless price catalog and the MartLLM skill.",
+  "author": {
+    "name": "MartLLM",
+    "email": "contact@martllm.com",
+    "url": "https://martllm.com"
+  },
+  "homepage": "https://martllm.com/docs/mcp",
+  "repository": "https://github.com/al-global-tech/martllm-claude-plugin",
+  "license": "MIT",
+  "keywords": ["ai video", "ai image", "music", "text to speech", "model prices", "mcp", "api"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://martllm.com/docs/mcp",
+  "supportUrl": "https://martllm.com/contact",
+  "privacyPolicyUrl": "https://martllm.com/privacy",
+  "termsOfServiceUrl": "https://martllm.com/terms"
+}
