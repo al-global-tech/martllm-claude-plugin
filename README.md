@@ -36,6 +36,12 @@ Ask in plain words, for example:
 
 More examples and every tool: [plugins/martllm/README.md](plugins/martllm/README.md) and https://martllm.com/docs/mcp.
 
+## In the Claude app too
+
+The same tools work in claude.ai and Claude Desktop without a plugin: Settings → Connectors → Add custom connector,
+paste `https://api.martllm.com/mcp/connect`, sign in and press Allow. Guide:
+[Claude app](https://martllm.com/docs/claude-app?ref=github:martllm-claude-plugin).
+
 ## Costs
 
 MartLLM is prepaid. Each request costs what its provider charged for it, and the price is shown before
